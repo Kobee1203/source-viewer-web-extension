@@ -254,8 +254,8 @@ importers:
         specifier: 4.25.12
         version: 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
       '@uiw/codemirror-theme-monokai-dimmed':
-        specifier: 4.25.12
-        version: 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
+        specifier: 4.25.14
+        version: 4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
       '@uiw/codemirror-theme-noctis-lilac':
         specifier: 4.25.12
         version: 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
@@ -1248,8 +1248,8 @@ packages:
   '@uiw/codemirror-theme-material@4.25.12':
     resolution: {integrity: sha512-Meh4ImDVV2QzOs4QsIuMK1G/O7dPUL2HzyYU4FfVoo0danFhEPj2kJhvxLu7qabFwqfuQHija208gP302RuLYg==}
 
-  '@uiw/codemirror-theme-monokai-dimmed@4.25.12':
-    resolution: {integrity: sha512-NVYQa6oaw5k+SkwMpBQ6R+47sd1mmT1Oc9xO3m0BZV5Cv/iP1BD1gIDdexmVUQWjX0CefjtJt/e1m4qslsdbTA==}
+  '@uiw/codemirror-theme-monokai-dimmed@4.25.14':
+    resolution: {integrity: sha512-OPpu7foiI/byF4+M6URHmgVtHbjLVtiCyPOFcGffkzK7l7W/lsE7UlKEcCbcTP4UiSN6q256Kph2YiHtCNlhAw==}
 
   '@uiw/codemirror-theme-monokai@4.25.12':
     resolution: {integrity: sha512-idJHGP/ucXvM9AduzA+zA+rUeeR/KX1AJoSDdOk33v8UZgfWqpEbvJLG/134t7dZiV1Qfy5NvxIB3A5kn04rwg==}
@@ -4599,11 +4599,11 @@ snapshots:
       - '@codemirror/state'
       - '@codemirror/view'
 
-  '@uiw/codemirror-theme-monokai-dimmed@4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)':
+  '@uiw/codemirror-theme-monokai-dimmed@4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)':
     dependencies:
       '@babel/runtime': 7.29.10
       '@lezer/highlight': 1.2.5
-      '@uiw/codemirror-themes': 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
+      '@uiw/codemirror-themes': 4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
     transitivePeerDependencies:
       - '@codemirror/language'
       - '@codemirror/state'
