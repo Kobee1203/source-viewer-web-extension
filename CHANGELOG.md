@@ -4,6 +4,32 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [1.16.0] - 2026-12-05
+
+### Added
+
+- **Non-Intrusive Extension Rating Prompt & Store Review Links** (#84):
+  - Created a standalone, framework-agnostic workspace package (`packages/extension-rating-prompt`) featuring a pure TypeScript eligibility engine and an isolated Shadow DOM Custom Element (`<extension-rating-prompt>`) supporting `floating` and `banner` layouts.
+  - Configured store review URLs for Chrome Web Store, Firefox Add-ons (AMO), and Microsoft Edge Add-ons, automatically hiding the prompt and links when a browser target has no configured store.
+  - Implemented non-intrusive trigger thresholds (7 days since first usage or 10 effective usages, capped at 1 usage per viewer session after successful code or font rendering), up to 2 snooze reminders (_Later_), permanent dismiss (`×`) and rated states, `browser.storage.sync` persistence with `browser.storage.local` fallback, and cross-tab synchronization via `storage.onChanged`.
+  - Integrated the floating prompt into the viewer (`viewer.html` standalone and in-place iframe) and added a permanent _Leave a review_ action in both `SettingsDialog` and the Options page.
+  - Added localized strings across all 9 supported locales (`de`, `en`, `es`, `fr`, `it`, `ja`, `pt_BR`, `pt_PT`, `zh_CN`), unit/integration tests, and documentation (`packages/extension-rating-prompt/README.md`, `README.md`, `docs/agents/architecture.md`).
+
+### Changed
+
+- **Dependency Updates**:
+  - Bumped `typescript-eslint` from `8.72.0` to `8.72.2` (#73).
+  - Bumped `stylelint-config-recess-order` from `7.8.2` to `7.10.0` (#74).
+  - Bumped `vue-tsc` from `3.3.13` to `3.3.14` (#75).
+  - Bumped `vue-codemirror6` from `1.7.0` to `1.8.0` (#76).
+  - Bumped `@lucide/vue` from `1.63.0` to `1.72.0` (#77).
+  - Bumped `@uiw/codemirror-theme-abcdef` from `4.25.12` to `4.25.13` (#78).
+  - Bumped `@codemirror/view` from `6.43.15` to `6.44.2` (#79).
+  - Bumped `@uiw/codemirror-theme-tokyo-night-day` from `4.25.12` to `4.25.14` (#80).
+  - Bumped `@uiw/codemirror-theme-eclipse` from `4.25.12` to `4.25.14` (#81).
+  - Bumped `@uiw/codemirror-theme-monokai-dimmed` from `4.25.12` to `4.25.14` (#82).
+  - Bumped `cross-spawn` from `7.0.6` to `7.1.2` and `node-forge` from `1.4.3` to `1.4.4` (#83).
+
 ## [1.15.0] - 2026-11-11
 
 ### Added
