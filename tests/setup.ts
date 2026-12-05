@@ -26,6 +26,10 @@ export const mockBrowser = {
     isAllowedFileSchemeAccess: vi.fn().mockResolvedValue(true),
   },
   storage: {
+    sync: {
+      get: vi.fn().mockResolvedValue({}),
+      set: vi.fn().mockResolvedValue(undefined),
+    },
     local: {
       get: vi.fn().mockResolvedValue({}),
       set: vi.fn().mockResolvedValue(undefined),
@@ -82,6 +86,7 @@ vi.mock('#i18n', () => ({
 
 beforeEach(() => {
   mockBrowser.extension.isAllowedFileSchemeAccess.mockResolvedValue(true);
+  mockBrowser.storage.sync.get.mockResolvedValue({});
   mockBrowser.storage.local.get.mockResolvedValue({});
   mockBrowser.storage.session.get.mockResolvedValue({});
 });

@@ -27,6 +27,19 @@
   --dialog-link: #3b82f6;
   --dialog-backdrop: rgb(0 0 0 / 50%);
   --link-hover-mix: black;
+  --ext-rating-bg: var(--dialog-bg);
+  --ext-rating-fg: var(--app-fg);
+  --ext-rating-muted: #a1a1aa;
+  --ext-rating-border: var(--dialog-border);
+  --ext-rating-shadow: 0 8px 24px rgb(0 0 0 / 45%);
+  --ext-rating-accent: var(--btn-active-bg);
+  --ext-rating-accent-hover: var(--btn-active-border);
+  --ext-rating-accent-fg: var(--btn-active-fg);
+  --ext-rating-btn-bg: var(--btn-bg);
+  --ext-rating-btn-bg-hover: var(--btn-bg-hover);
+  --ext-rating-btn-fg: var(--app-fg);
+  --ext-rating-btn-border: var(--btn-border);
+  --ext-rating-font-family: inherit;
 }
 
 :root[data-theme-type='light'] {
@@ -53,6 +66,8 @@
   --dialog-link: #00e;
   --dialog-backdrop: rgb(0 0 0 / 20%);
   --link-hover-mix: white;
+  --ext-rating-muted: #52525b;
+  --ext-rating-shadow: 0 8px 24px rgb(0 0 0 / 15%);
 }
 
 html,

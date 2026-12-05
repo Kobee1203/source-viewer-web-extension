@@ -18,7 +18,7 @@ A browser extension that replaces the browser's plain "View Source" with a reada
 - **Native Viewer Toggle**: A toolbar button to open the browser's built-in `view-source:` viewer (same tab, or new tab with middle/Ctrl/Cmd-click).
 - **Smart Fallback**: Detects restricted domains (like the Chrome Web Store) and falls back gracefully to the browser's native source viewer.
 - **Localized**: Available in 9 languages (English, French, Spanish, German, Italian, Japanese, Simplified Chinese, and Brazilian/European Portuguese).
-- **Cross-Platform**: Compatible with both Google Chrome and Mozilla Firefox (both Manifest V3).
+- **Cross-Platform**: Compatible with Google Chrome, Mozilla Firefox, and Microsoft Edge (all Manifest V3).
 
 ## Installation
 
@@ -29,6 +29,14 @@ Visit the [Firefox Add-ons](https://addons.mozilla.org/fr/firefox/addon/source-c
 ### Chrome
 
 Visit the [Chrome Web Store](https://chromewebstore.google.com/detail/source-code-viewer/ninadapabgjafeobaoomggobomaogcdi) page.
+
+### Edge
+
+Visit the [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hkidmldoeanehjofncoejjomlpcbimao) page.
+
+## Reusable Packages
+
+- [`packages/extension-rating-prompt`](packages/extension-rating-prompt/README.md): Framework-agnostic Shadow DOM rating prompt and store-review link manager (usable across Chrome, Firefox, and Edge extensions without WXT or Vue dependencies).
 
 ## Development
 
