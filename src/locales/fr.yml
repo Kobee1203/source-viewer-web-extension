@@ -10,6 +10,9 @@ settingsOpenInNewTab: 'Nouvel onglet (par défaut)'
 settingsOpenInCurrentTab: 'Onglet actuel (In-place)'
 settingsContextMenuLabel: 'Menu contextuel'
 settingsContextMenuDescription: "Afficher 'Afficher le code source avec Source Viewer' dans le menu contextuel du clic droit."
+settingsRateLabel: "Noter l'extension"
+settingsRateDescription: 'Vous appréciez Source Code Viewer ? Laissez une note ou un avis sur le store de votre navigateur.'
+settingsRateButton: 'Laisser un avis'
 viewerClose: 'Fermer la visionneuse'
 viewerWordWrap: 'Retour à la ligne automatique'
 viewerTheme: 'Thème :'
@@ -105,3 +108,9 @@ sidebarTitle: 'Références'
 sidebarEmpty: 'Aucune référence trouvée'
 sidebarCircular: '(circulaire)'
 sidebarLoading: 'Chargement...'
+ratingPromptTitle: 'Vous appréciez Source Code Viewer ?'
+ratingPromptMessage: 'Votre avis aide les autres utilisateurs à découvrir cette extension.'
+ratingPromptRate: "Noter l'extension"
+ratingPromptLater: 'Plus tard'
+ratingPromptDismiss: 'Ne plus demander'
+ratingPromptRegion: "Invitation à noter l'extension"

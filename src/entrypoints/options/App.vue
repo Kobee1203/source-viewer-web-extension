@@ -1,11 +1,14 @@
 <script setup lang="ts">
 import { computed } from 'vue';
+import { Star } from '@lucide/vue';
 import { type OpenInMode, usePreferences } from '@/composables/usePreferences';
 import { DEFAULT_FONT_SIZE } from '@/utils/fonts';
 import { t } from '@/utils/i18n';
+import { getExtensionStoreReviewUrl, openExtensionStoreReview } from '@/utils/rating';
 import { THEMES } from '@/utils/themes';
 
 const { themeId, wordWrap, codeFontSize, openIn, contextMenu } = usePreferences();
+const storeReviewUrl = getExtensionStoreReviewUrl();
 
 const fontSizes = computed(() => {
   const sizes: { value: number; label: string }[] = [];
@@ -42,6 +45,10 @@ function onWordWrapChange(event: Event): void {
   if (event.target instanceof HTMLInputElement) {
     wordWrap.value = event.target.checked;
   }
+}
+
+function onRateClick(): void {
+  void openExtensionStoreReview();
 }
 </script>
 
@@ -110,6 +117,17 @@ function onWordWrapChange(event: Event): void {
           class="setting-checkbox"
           @change="onWordWrapChange"
         />
+      </div>
+
+      <div v-if="storeReviewUrl" class="setting-row">
+        <div class="setting-info">
+          <span class="setting-label">{{ t('settingsRateLabel') }}</span>
+          <span class="setting-desc">{{ t('settingsRateDescription') }}</span>
+        </div>
+        <button type="button" class="setting-rate-btn" @click="onRateClick">
+          <Star :size="14" aria-hidden="true" />
+          <span>{{ t('settingsRateButton') }}</span>
+        </button>
       </div>
     </div>
   </main>
@@ -185,5 +203,25 @@ function onWordWrapChange(event: Event): void {
   width: 18px;
   height: 18px;
   cursor: pointer;
+}
+
+.setting-rate-btn {
+  display: inline-flex;
+  flex-shrink: 0;
+  gap: 6px;
+  align-items: center;
+  height: 32px;
+  padding: 0 12px;
+  font-family: inherit;
+  font-size: 13px;
+  color: var(--app-fg);
+  cursor: pointer;
+  background: var(--app-bg);
+  border: 1px solid var(--select-border);
+  border-radius: 5px;
+}
+
+.setting-rate-btn:hover {
+  background: var(--select-bg);
 }
 </style>

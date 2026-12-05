@@ -87,6 +87,7 @@
     "@xmldom/xmldom": "^0.9.12",
     "codemirror": "^6.0.2",
     "css-select": "^7.0.0",
+    "extension-rating-prompt": "workspace:*",
     "htmlparser2": "^12.0.0",
     "js-beautify": "^2.0.3",
     "jsonc-parser": "^3.3.1",

@@ -119,6 +119,7 @@ flowchart TB
 
 ### 4. Storage & Persistence
 
+- **`browser.storage.sync` (with `browser.storage.local` fallback)**: Persists the non-intrusive rating prompt state (`source-viewer:rating-prompt`: install timestamp, session-capped usage counter, snooze/dismiss/rated status) managed by the standalone `extension-rating-prompt` package (`src/utils/rating.ts` + `src/composables/useRatingPrompt.ts`) and synchronized across open viewer tabs via `storage.onChanged`.
 - **`browser.storage.local`**: Global extension preferences (theme, word wrap, font size, `openIn` preference, `contextMenu`).
 - **`browser.storage.session`**: In-memory session store managed by the background script to hold captured host tab source payloads keyed by viewer tab ID (`viewer:tab:<id>`), enabling seamless source transfer to standalone viewer tabs and live tab refresh.
 - **`sessionStorage`**: In-memory tab-scoped snapshot storage for standalone local files dropped into the viewer or selected via file picker without a persistent URL. Ensures F5 reloads preserve the active document.

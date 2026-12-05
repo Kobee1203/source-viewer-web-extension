@@ -10,6 +10,7 @@ import Toolbar from '@/components/Toolbar.vue';
 import { useSourceFetch } from '@/composables/source/useSourceFetch';
 import { useLocalDirectory } from '@/composables/useLocalDirectory';
 import { usePreferences } from '@/composables/usePreferences';
+import { useRatingPrompt } from '@/composables/useRatingPrompt';
 import { useReferenceSidebar } from '@/composables/useReferenceSidebar';
 import { useViewerDragAndDrop } from '@/composables/viewer/useViewerDragAndDrop';
 import { useViewerNavigationResolver } from '@/composables/viewer/useViewerNavigationResolver';
@@ -23,7 +24,14 @@ const sidebar = useReferenceSidebar();
 const { themeId, wordWrap, codeFontSize, openIn, contextMenu } = usePreferences();
 
 const baseUrl = computed(() => sourceFetch.targetUrl.value?.toString() ?? '');
+const appViewerRef = useTemplateRef('appViewer');
 const codeView = useTemplateRef('codeView');
+const isContentRendered = computed(
+  () =>
+    !sourceFetch.loading.value &&
+    !sourceFetch.errorMessage.value &&
+    (sourceFetch.resourceType.value === 'font' || sourceFetch.code.value.length > 0),
+);
 
 const { openLocalFile, pickAndOpenLocalFile, openDirectory, onDirectoryLoaded, closeDirectory } =
   useViewerProjectActions({
@@ -63,11 +71,16 @@ useViewerDragAndDrop({
   onDropFile: (file) => openLocalFile(file),
 });
 
+useRatingPrompt({
+  isContentRendered,
+  target: appViewerRef,
+});
+
 void sourceFetch.load();
 </script>
 
 <template>
-  <div id="app-viewer">
+  <div id="app-viewer" ref="appViewer" :class="{ 'has-status-bar': sourceFetch.byteSize.value !== null }">
     <Toolbar
       v-model:theme-id="themeId"
       v-model:word-wrap="wordWrap"
@@ -155,6 +168,10 @@ void sourceFetch.load();
   flex-direction: column;
   height: 100vh;
   margin: 0;
+}
+
+#app-viewer.has-status-bar {
+  --ext-rating-offset-bottom: 44px;
 }
 
 #main-area {
