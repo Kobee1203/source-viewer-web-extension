@@ -82,7 +82,7 @@
     "@uiw/codemirror-theme-tomorrow-night-blue": "4.25.12",
     "@uiw/codemirror-theme-vscode": "4.25.12",
     "@uiw/codemirror-theme-white": "4.25.12",
-    "@uiw/codemirror-theme-xcode": "4.25.12",
+    "@uiw/codemirror-theme-xcode": "4.25.14",
     "@wxt-dev/i18n": "^0.2.8",
     "@xmldom/xmldom": "^0.9.12",
     "codemirror": "^6.0.2",

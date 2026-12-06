@@ -300,8 +300,8 @@ importers:
         specifier: 4.25.12
         version: 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
       '@uiw/codemirror-theme-xcode':
-        specifier: 4.25.12
-        version: 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
+        specifier: 4.25.14
+        version: 4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
       '@wxt-dev/i18n':
         specifier: ^0.2.8
         version: 0.2.8(wxt@0.21.5(esbuild@0.28.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))(rolldown@1.2.14)(typescript@6.0.3)(vite@8.3.4(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(web-ext@10.8.0(jiti@2.7.0)(supports-color@10.2.2)))
@@ -1272,8 +1272,8 @@ packages:
   '@uiw/codemirror-theme-white@4.25.12':
     resolution: {integrity: sha512-THhgni3PZDl3/MpMIyFKl5MoTip8Ad66eHGJUGybiMhZ7zbF1Z5h+X6MPLHH+LVy6HiQrK4uMgsADa21htV8Mw==}
 
-  '@uiw/codemirror-theme-xcode@4.25.12':
-    resolution: {integrity: sha512-thpqpL7NWCZaRTypbhasc+N0PFZHGJC8LnxVfgJCYiJVdAMN+kGxwjlethI/74oqG4TUuZ7BbFODAboensvd+w==}
+  '@uiw/codemirror-theme-xcode@4.25.14':
+    resolution: {integrity: sha512-j2RJwlctwXDc8iqNFA/AIwFnMHNwF0t3Q05DLeXTzwVH+a/ZgfOLb3ng5PFleThLaqptKJ1DPFR96DfGnyZe/w==}
 
   '@uiw/codemirror-themes@4.25.12':
     resolution: {integrity: sha512-3bLX6C+gstr82SmY2FAj2TfHXnl2SnC+whRZJmRsv82wMhG8RZlZVy+o0rLuGRIPD9acuY0gpouHVRNUnzBj3g==}
@@ -4676,11 +4676,11 @@ snapshots:
       - '@codemirror/state'
       - '@codemirror/view'
 
-  '@uiw/codemirror-theme-xcode@4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)':
+  '@uiw/codemirror-theme-xcode@4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)':
     dependencies:
       '@babel/runtime': 7.29.10
       '@lezer/highlight': 1.2.5
-      '@uiw/codemirror-themes': 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
+      '@uiw/codemirror-themes': 4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
     transitivePeerDependencies:
       - '@codemirror/language'
       - '@codemirror/state'
