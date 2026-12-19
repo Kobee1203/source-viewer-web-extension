@@ -201,8 +201,8 @@ importers:
         specifier: 4.25.13
         version: 4.25.13(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
       '@uiw/codemirror-theme-abyss':
-        specifier: 4.25.12
-        version: 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
+        specifier: 4.25.14
+        version: 4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
       '@uiw/codemirror-theme-androidstudio':
         specifier: 4.25.12
         version: 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
@@ -1173,8 +1173,8 @@ packages:
   '@uiw/codemirror-theme-abcdef@4.25.13':
     resolution: {integrity: sha512-Ab602Znl/rC1qpmxiSCqLYR6KMG+JQXGjhr+W6tSdwW92af14g58ct9QpnVOlzBNo6Guk7nGp97V4FTun6jyTQ==}
 
-  '@uiw/codemirror-theme-abyss@4.25.12':
-    resolution: {integrity: sha512-cJfTpXqYD8a9MCVXDpI7aqTYWnRy7btsTkH6F0VbOJqES7qp+6XHOL/uB8unB0k/fY6HwXmuWuEBKeLls4rs6Q==}
+  '@uiw/codemirror-theme-abyss@4.25.14':
+    resolution: {integrity: sha512-64DahtowDNxunGTTCAJWMQnENqhgNInw2MMdlZwPragCTlfG7yKP9yP57pHfrvVZ7oG2MH4+U5FHZ2sid9hQ4w==}
 
   '@uiw/codemirror-theme-androidstudio@4.25.12':
     resolution: {integrity: sha512-QQHP/y0pYrx8cFA0tnvRRtflKMFlKdl5GzBtzDSwUELymDj1Dz84TxDxjhndjZc4tCNNseBZF5+BUacfxQncMg==}
@@ -4347,11 +4347,11 @@ snapshots:
       - '@codemirror/state'
       - '@codemirror/view'
 
-  '@uiw/codemirror-theme-abyss@4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)':
+  '@uiw/codemirror-theme-abyss@4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)':
     dependencies:
       '@babel/runtime': 7.29.10
       '@lezer/highlight': 1.2.5
-      '@uiw/codemirror-themes': 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
+      '@uiw/codemirror-themes': 4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
     transitivePeerDependencies:
       - '@codemirror/language'
       - '@codemirror/state'
