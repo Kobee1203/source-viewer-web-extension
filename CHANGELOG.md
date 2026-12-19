@@ -4,6 +4,25 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Changed
+
+- **Dependency Updates**:
+  - Bumped `eslint` from `10.13.0` to `10.16.0`, `typescript-eslint` from `8.72.2` to `8.74.0` and `@trivago/prettier-plugin-sort-imports` from `6.0.2` to `6.0.3`, and updated the `glob` overrides in `pnpm-workspace.yaml`.
+  - Bumped `@uiw/codemirror-theme-xcode` from `4.25.12` to `4.25.14` (#85).
+  - Bumped `@uiw/codemirror-theme-abyss` from `4.25.12` to `4.25.14` (#86).
+  - Bumped `@uiw/codemirror-theme-tomorrow-night-blue` from `4.25.12` to `4.25.14` (#87).
+  - Bumped `@uiw/codemirror-theme-github` from `4.25.12` to `4.25.14` (#88).
+  - Bumped `playwright` and `@playwright/test` from `1.64.1` to `1.66.1` (#89).
+  - Bumped the transitive dependency `vite` from `8.3.4` to `8.4.4` (#90).
+
+### Fixed
+
+- **E2E Test Runner**: Aligned `@playwright/test` with `playwright` so a single `playwright-core` copy is installed. A version mismatch made every E2E spec fail with `test.describe() did not expect to be called here` and `No tests found` (#89).
+
+### Maintenance
+
+- **Dependabot Configuration**: Added a `playwright` group (`playwright` and `@playwright/*`) in `.github/dependabot.yml` so both packages are always updated together in a single pull request (#89).
+
 ## [1.16.0] - 2026-12-05
 
 ### Added
