@@ -9,3 +9,9 @@ updates:
     directory: '/'
     schedule:
       interval: 'weekly'
+    groups:
+      # playwright and @playwright/test share playwright-core types: one pull request moves them together.
+      playwright:
+        patterns:
+          - 'playwright'
+          - '@playwright/*'
