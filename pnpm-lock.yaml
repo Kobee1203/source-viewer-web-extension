@@ -267,8 +267,8 @@ importers:
         specifier: 4.25.12
         version: 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
       '@uiw/codemirror-theme-okaidia':
-        specifier: 4.25.12
-        version: 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
+        specifier: 4.25.14
+        version: 4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
       '@uiw/codemirror-theme-quietlight':
         specifier: 4.25.12
         version: 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
@@ -1244,8 +1244,8 @@ packages:
   '@uiw/codemirror-theme-nord@4.25.12':
     resolution: {integrity: sha512-UNL23kxoGrEgBu0DBSDNGOyQI97bsBUqWU3SqdGVBHBvsSG00QJLNrVT6IjsGj2HHf+slgIz57I03AEDi9XDJA==}
 
-  '@uiw/codemirror-theme-okaidia@4.25.12':
-    resolution: {integrity: sha512-uUpcPstUyy+GMrYPxfhDHRJmKLhEeWETOIYNgkhdAGfyDCkVGXmkkvWlrHjZXvPkkG5VCoBQY475wnoWHkY5Vw==}
+  '@uiw/codemirror-theme-okaidia@4.25.14':
+    resolution: {integrity: sha512-dfr3Uc+324bubvQVFPQo4WNOShCF8uI+hfgPFiWZqnyOvyUIZq5AeAIQncXqddIzGSqCZPH5r/+402CDkU5nsw==}
 
   '@uiw/codemirror-theme-quietlight@4.25.12':
     resolution: {integrity: sha512-RCC32naV6r3RASDxKjjydoPYYPIPQwNQ69u4BHy9UfmAcvZFvjbz9u9c2+Sw5GC/Zza7tSbbCK13VcMvCHvMFQ==}
@@ -4590,11 +4590,11 @@ snapshots:
       - '@codemirror/state'
       - '@codemirror/view'
 
-  '@uiw/codemirror-theme-okaidia@4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)':
+  '@uiw/codemirror-theme-okaidia@4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)':
     dependencies:
       '@babel/runtime': 7.29.10
       '@lezer/highlight': 1.2.5
-      '@uiw/codemirror-themes': 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
+      '@uiw/codemirror-themes': 4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
     transitivePeerDependencies:
       - '@codemirror/language'
       - '@codemirror/state'
