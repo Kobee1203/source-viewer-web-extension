@@ -4,8 +4,14 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [1.16.1] - 2026-12-20
+
 ### Changed
 
+- **Localized Store Listing & Metadata Validation**:
+  - Switched the extension manifest `name` in `wxt.config.ts` to localized i18n keys (`__MSG_extName__` for Chrome/Edge ≤ 75 chars, `__MSG_extNameFirefox__` for Firefox AMO ≤ 45 chars) across all 9 supported locales (`de`, `en`, `es`, `fr`, `it`, `ja`, `pt_BR`, `pt_PT`, `zh_CN`).
+  - Enriched `extDescription` and `store/metadata/*` (`summary.txt`, `description.md`, and `.checksums.json`) across all 9 locales to highlight CodeMirror 6, XML formatting, structural search (`XPath`, `CSS Selectors`, `JSONPath`), web font formats (`woff2`/`woff`/`ttf`/`otf`/`eot`), local files/folders, 45 themes, `Alt+U`, and privacy-first GPL-3.0 open-source positioning.
+  - Extended `scripts/check-store-metadata.ts` and `scripts/metadata/validator.ts` (with a shared `localeParser.ts` helper and unit tests in `tests/scripts/metadataValidator.test.ts`) to enforce manifest `extName`, `extNameFirefox`, and `extDescription` length limits in CI.
 - **Dependency Updates**:
   - Bumped `eslint` from `10.13.0` to `10.16.0`, `typescript-eslint` from `8.72.2` to `8.74.0` and `@trivago/prettier-plugin-sort-imports` from `6.0.2` to `6.0.3`, and updated the `glob` overrides in `pnpm-workspace.yaml`.
   - Bumped `@uiw/codemirror-theme-xcode` from `4.25.12` to `4.25.14` (#85).
@@ -14,6 +20,11 @@ All notable changes to this project will be documented in this file.
   - Bumped `@uiw/codemirror-theme-github` from `4.25.12` to `4.25.14` (#88).
   - Bumped `playwright` and `@playwright/test` from `1.64.1` to `1.66.1` (#89).
   - Bumped the transitive dependency `vite` from `8.3.4` to `8.4.4` (#90).
+  - Bumped `@uiw/codemirror-theme-okaidia` from `4.25.12` to `4.25.14` (#91).
+  - Bumped `@uiw/codemirror-theme-nord` from `4.25.12` to `4.25.14` (#92).
+  - Bumped `@uiw/codemirror-theme-material` from `4.25.12` to `4.25.14` (#93).
+  - Bumped `eslint-plugin-vue` from `10.12.0` to `10.13.0` (#94).
+  - Bumped `@wxt-dev/i18n` from `0.2.8` to `0.2.9` (#95).
 
 ### Fixed
 
