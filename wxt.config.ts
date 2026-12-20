@@ -16,11 +16,8 @@ export default defineConfig({
     },
   }),
   manifest: ({ browser }) => ({
-    // AMO (Firefox) caps the manifest name at 45 characters; Chrome allows ~75.
-    name:
-      browser === 'firefox'
-        ? 'Source Code & Font Viewer - HTML/CSS/JS/JSON'
-        : 'Source Code & Font Viewer - HTML, CSS, JS, JSON & XML Formatter',
+    // AMO (Firefox) caps the manifest name at 45 characters; Chrome/Edge allow up to 75.
+    name: browser === 'firefox' ? '__MSG_extNameFirefox__' : '__MSG_extName__',
     description: '__MSG_extDescription__',
     default_locale: 'en',
     permissions: ['activeTab', 'tabs', 'storage', 'scripting', 'contextMenus'],

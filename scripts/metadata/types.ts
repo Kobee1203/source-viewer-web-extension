@@ -5,7 +5,7 @@ export interface MetadataContent {
 
 export interface ValidationIssue {
   locale: string;
-  file: 'summary.txt' | 'description.md' | 'directory';
+  file: 'summary.txt' | 'description.md' | 'directory' | 'locale.yml';
   message: string;
   level: 'error' | 'warning';
 }
@@ -15,7 +15,15 @@ export interface LocaleValidationResult {
   valid: boolean;
   summaryLength: number;
   bulletCount: number;
+  extNameLength: number;
+  extNameFirefoxLength: number;
+  extDescriptionLength: number;
   issues: ValidationIssue[];
+}
+
+export interface ValidationOptions {
+  storeMetadataDir?: string;
+  srcLocalesDir?: string;
 }
 
 export interface ValidationReport {

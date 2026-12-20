@@ -1,4 +1,4 @@
-import { MAX_SUMMARY_LENGTH } from './metadata/config';
+import { MAX_CHROME_NAME_LENGTH, MAX_FIREFOX_NAME_LENGTH, MAX_SUMMARY_LENGTH } from './metadata/config';
 import { validateAllMetadata } from './metadata/validator';
 
 function main(): void {
@@ -7,17 +7,20 @@ function main(): void {
   const report = validateAllMetadata();
 
   console.log(`Reference bullet points: ${report.referenceBullets}\n`);
-  console.log('Locale | Summary Length | Bullets | Status');
-  console.log('-------|----------------|---------|-------');
+  console.log('Locale | Name (C/E) | Name (FF) | Desc      | Summary   | Bullets | Status');
+  console.log('-------|------------|-----------|-----------|-----------|---------|-------');
 
   let hasWarnings = false;
 
   for (const res of report.results) {
     const status = res.valid ? '✅ OK' : '❌ FAIL';
-    const summaryCol = `${res.summaryLength.toString().padStart(3, ' ')}/${MAX_SUMMARY_LENGTH} chars`;
+    const nameChromeCol = `${res.extNameLength.toString().padStart(2, ' ')}/${MAX_CHROME_NAME_LENGTH}`;
+    const nameFirefoxCol = `${res.extNameFirefoxLength.toString().padStart(2, ' ')}/${MAX_FIREFOX_NAME_LENGTH}`;
+    const descCol = `${res.extDescriptionLength.toString().padStart(3, ' ')}/${MAX_SUMMARY_LENGTH}`;
+    const summaryCol = `${res.summaryLength.toString().padStart(3, ' ')}/${MAX_SUMMARY_LENGTH}`;
     const bulletCol = `${res.bulletCount.toString().padStart(2, ' ')}/${report.referenceBullets}`;
     console.log(
-      `${res.locale.padEnd(6, ' ')} | ${summaryCol.padEnd(14, ' ')} | ${bulletCol.padEnd(7, ' ')} | ${status}`,
+      `${res.locale.padEnd(6, ' ')} | ${nameChromeCol.padEnd(10, ' ')} | ${nameFirefoxCol.padEnd(9, ' ')} | ${descCol.padEnd(9, ' ')} | ${summaryCol.padEnd(9, ' ')} | ${bulletCol.padEnd(7, ' ')} | ${status}`,
     );
 
     for (const issue of res.issues) {

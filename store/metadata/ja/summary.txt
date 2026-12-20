@@ -1,1 +1,1 @@
-構文ハイライトでソースコードを表示・整形（HTML・CSS・JS・JSON・XML）。フォントビューアとグリフ一覧も搭載。
+HTML・CSS・JS・JSON・XMLを構文ハイライト＆自動整形。XPath/JSONPath検索、45テーマ、フォントビューア搭載。

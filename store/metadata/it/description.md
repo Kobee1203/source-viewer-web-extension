@@ -1,18 +1,19 @@
-Stanco del solito e noioso visualizzatore del codice sorgente del browser? Source Code & Font Viewer è qui per questo. Visualizza e formatta il codice sorgente di qualsiasi pagina web con una formattazione perfetta e un'elegante evidenziazione della sintassi, direttamente dal menu contestuale o con un singolo clic sull'icona della barra degli strumenti. Basta con muri di testo illeggibile. Solo codice pulito e colorato, proprio come dovrebbe essere.
+Stanco del visualizzatore di codice sorgente piatto e senza stile del tuo browser? Source Code & Font Viewer lo sostituisce con codice pulito, colorato e formattato correttamente. Visualizza e abbellisci il sorgente di qualsiasi pagina web dal menu contestuale, dall'icona nella barra degli strumenti o dalla scorciatoia da tastiera Alt+U: basta muri di testo illeggibile.
 
-✨ Cosa offre:
-• Splendida evidenziazione della sintassi per HTML, CSS, JavaScript, JSON e XML
-• Formattazione e riorganizzazione automatica: Pretty-print per CSS, JS, JSON e HTML minimizzati
-• Formattazione automatica immediata quando apri direttamente un file CSS/JS/JSON/XML non formattato
-• Una barra laterale interattiva di riferimento e albero del sito: esplora tutti gli script esterni, i fogli di stile, i font, le immagini e le risorse collegate in un albero di file virtuale organizzato, con scorciatoie rapide per ispezionare qualsiasi elemento
-• Pulsante di copia rapida suddiviso: copia il codice formattato con un solo clic, oppure usa il menu a discesa per copiare il codice sorgente originale o l'URL con feedback istantaneo
-• Ricerca full-text (Cmd/Ctrl+F) nell'intero codice sorgente (non solo nella parte visibile) con successivo/precedente, maiuscole/minuscole, parola intera, espressioni regolari e modalità di ricerca strutturale avanzate (XPath, Selettori CSS, JSONPath)
-• Download con un solo clic del codice sorgente formattato con un nome file intelligente: l'HTML scaricato viene comunque visualizzato localmente e i fogli di stile continuano a trovare i relativi font e immagini
-• Un visualizzatore di font integrato: anteprima di qualsiasi font web (woff2, woff, ttf, otf) con testo di prova personalizzato, dimensione, spessore e stile, più una griglia di glifi dei caratteri coperti (clicca su un glifo per copiarlo)
-• Una gamma di temi chiari e scuri
-• A capo automatico, numeri di riga e compressione del codice (code folding)
-• Link cliccabili per passare da una risorsa all'altra senza uscire dal visualizzatore
-• Passaggio con un solo clic al visualizzatore nativo del browser
-• Disponibile in più lingue
+✨ Cosa ottieni:
+• Evidenziazione della sintassi per HTML, CSS, JavaScript, JSON e XML basata su CodeMirror 6
+• Formattazione e abbellimento automatici: rendi leggibili i file HTML, CSS, JS, JSON e XML minificati
+• Formattazione automatica sul posto (in-place) aprendo direttamente URL CSS, JS, JSON o XML grezzi, mantenendo l'URL originale nella barra degli indirizzi
+• Barra laterale dei riferimenti e albero virtuale interattivi: esplora script esterni, fogli di stile, font, immagini e risorse collegate con scorciatoie rapide di ispezione
+• Ricerca full-text e strutturale (Cmd/Ctrl+F) sull'intero sorgente: maiuscole/minuscole, parola intera, espressioni regolari, oltre a XPath, selettori CSS (HTML/XML) e JSONPath (JSON) con esempi di sintassi integrati
+• Visualizzatore di font web integrato: anteprima di font woff2, woff, ttf, otf ed eot con testo personalizzato, dimensione, spessore, stile, selettore del sistema di scrittura e griglia di glifi cliccabile (clicca un glifo per copiarlo)
+• File e cartelle locali: trascina e rilascia file e cartelle locali HTML, CSS, JS, JSON o XML direttamente nel visualizzatore, oppure ispeziona URL file:///
+• Pulsante diviso di copia rapida: copia il codice formattato con un clic oppure usa il menu a tendina per copiare il sorgente grezzo o l'URL con conferma istantanea
+• Download con un clic e nomi file intelligenti: l'HTML scaricato continua a essere renderizzato localmente e i fogli di stile continuano a risolvere font e immagini
+• 45 temi chiari e scuri (Dracula, Monokai, Nord, Tokyo Night, GitHub, VS Code, Solarized e altri) con dimensione del carattere regolabile
+• A capo automatico, numeri di riga, compressione del codice e link cliccabili per spostarsi tra le risorse senza lasciare il visualizzatore
+• Scorciatoia da tastiera (Alt+U) e ritorno con un clic alla vista sorgente nativa del browser
+• 100% gratuito, open source (GPL-3.0) e attento alla privacy: zero pubblicità, zero analisi, zero tracciamento — tutto gira localmente nel browser
+• Disponibile in 9 lingue (inglese, francese, tedesco, spagnolo, italiano, giapponese, portoghese, cinese semplificato)
 
-Ottimo per sviluppatori, web designer e chiunque debba visualizzare o formattare codice sorgente HTML, CSS, JavaScript, JSON o XML, o ispezionare un font web. Un visualizzatore di codice sorgente pulito, visualizzatore JSON/XML, visualizzatore di font e formattatore di codice tutto in uno.
+Perfetto per sviluppatori web, ingegneri front-end, tester QA e designer che cercano un visualizzatore e formattatore HTML/CSS/JS/JSON/XML pulito, un ispettore XPath/CSS/JSONPath o un visualizzatore di font web in un'unica estensione leggera e rispettosa della privacy.

@@ -1,1 +1,1 @@
-查看并格式化源代码，支持语法高亮：HTML、CSS、JS、JSON、XML，另含字体查看器与字形网格。
+查看并格式化 HTML、CSS、JS、JSON 和 XML，支持语法高亮、XPath/JSONPath 搜索、45 款主题与字体查看器。

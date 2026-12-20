@@ -1,18 +1,19 @@
-Cansado de olhar para o visualizador de código-fonte insípido e sem estilo do seu navegador? O Source Code & Font Viewer está aqui para resolver isso. Veja e formate o código-fonte de qualquer página Web com uma formatação adequada e um bonito realce de sintaxe, diretamente a partir do menu de contexto ou com um único clique no ícone da barra de ferramentas. Chega de blocos de texto ilegíveis. Apenas código limpo e colorido, como deve ser.
+Cansado do visualizador de código-fonte simples e sem estilo do seu navegador? O Source Code & Font Viewer substitui-o por código limpo, colorido e devidamente formatado. Veja e formate o código-fonte de qualquer página web a partir do menu de contexto, do ícone da barra de ferramentas ou do atalho de teclado Alt+U — sem mais blocos de texto ilegíveis.
 
 ✨ O que obtém:
-• Bonito realce de sintaxe para HTML, CSS, JavaScript, JSON e XML
-• Formatação e melhoria automáticas: formate com boa apresentação CSS, JS, JSON e HTML minificados
-• Formatação automática no local ao abrir diretamente um ficheiro CSS/JS/JSON/XML não formatado
-• Barra lateral de referência e árvore de site interativas: navegue por todos os scripts externos, folhas de estilo, tipos de letra, imagens e recursos associados numa árvore de ficheiros virtual organizada, com atalhos rápidos para inspecionar qualquer elemento
-• Botão dividido de cópia rápida: copie o código formatado com um único clique ou utilize o menu suspenso para copiar o código-fonte original ou o URL com confirmação imediata
-• Pesquisa de texto integral (Cmd/Ctrl+F) em todo o código-fonte (e não apenas na parte visível) com seguinte/anterior, diferenciar maiúsculas/minúsculas, palavra inteira, expressões regulares e modos de pesquisa estrutural avançados (XPath, Seletores CSS, JSONPath)
-• Transferência com um clique do código-fonte formatado com um nome de ficheiro inteligente: o HTML transferido continua a ser apresentado localmente e as folhas de estilo continuam a encontrar os seus tipos de letra e imagens
-• Visualizador de tipos de letra integrado: pré-visualize qualquer fonte Web (woff2, woff, ttf, otf) com o seu próprio texto de exemplo, tamanho, peso e estilo, além de uma grelha de glifos dos carateres abrangidos (clique num glifo para o copiar)
-• Diversos temas claros e escuros
-• Quebra de linha, numeração de linhas e recolha de código
-• Ligações clicáveis para alternar entre recursos sem sair do visualizador
-• Alternância com um clique de volta para a visualização nativa do código-fonte do navegador
-• Disponível em vários idiomas
+• Realce de sintaxe para HTML, CSS, JavaScript, JSON e XML com CodeMirror 6
+• Formatação e embelezamento automáticos: torne legíveis ficheiros HTML, CSS, JS, JSON e XML minificados
+• Formatação automática no local (in-place) ao abrir diretamente URLs em bruto de CSS, JS, JSON ou XML, mantendo o URL original na barra de endereços
+• Barra lateral de referências e árvore virtual interativas: explore todos os scripts externos, folhas de estilo, tipos de letra, imagens e recursos ligados com atalhos rápidos de inspeção
+• Pesquisa de texto integral e estrutural (Cmd/Ctrl+F) em todo o código-fonte: maiúsculas/minúsculas, palavra inteira, expressões regulares, além de XPath, seletores CSS (HTML/XML) e JSONPath (JSON) com exemplos integrados
+• Visualizador de tipos de letra web integrado: pré-visualize woff2, woff, ttf, otf e eot com texto de exemplo personalizado, tamanho, peso, estilo, seletor de sistema de escrita e grelha de glifos clicável (clique num glifo para copiar)
+• Ficheiros e pastas locais: arraste e largue ficheiros e pastas locais HTML, CSS, JS, JSON ou XML diretamente no visualizador, ou inspecione URLs file:///
+• Botão dividido de cópia rápida: copie o código formatado num clique ou use o menu pendente para copiar o código em bruto ou o URL com confirmação instantânea
+• Transferência num clique com nomes inteligentes: o HTML transferido continua a ser renderizado localmente e as folhas de estilo mantêm o acesso aos tipos de letra e imagens
+• 45 temas claros e escuros (Dracula, Monokai, Nord, Tokyo Night, GitHub, VS Code, Solarized e mais) com tamanho de letra ajustável
+• Quebra de linha, números de linha, recolha de código e ligações clicáveis para navegar entre recursos sem sair do visualizador
+• Atalho de teclado (Alt+U) e regresso num clique à vista de código-fonte nativa do navegador
+• 100% gratuito, código aberto (GPL-3.0) e focado na privacidade: sem anúncios, sem análises, sem rastreio — tudo é executado localmente no navegador
+• Disponível em 9 idiomas (inglês, francês, alemão, espanhol, italiano, japonês, português, chinês simplificado)
 
-Excelente para programadores, designers Web e qualquer pessoa que precise de ver ou formatar código-fonte HTML, CSS, JavaScript, JSON ou XML, ou inspecionar um tipo de letra Web. Um visualizador de código-fonte limpo, visualizador de JSON/XML, visualizador de tipos de letra e formatador de código, tudo num só.
+Excelente para programadores web, engenheiros front-end, testadores de QA e designers que precisam de um visualizador e formatador HTML/CSS/JS/JSON/XML limpo, inspetor XPath/CSS/JSONPath ou visualizador de tipos de letra numa única extensão leve e amiga da privacidade.

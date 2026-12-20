@@ -1,6 +1,8 @@
 import path from 'node:path';
 
 export const REFERENCE_LOCALE = 'en';
+export const MAX_CHROME_NAME_LENGTH = 75;
+export const MAX_FIREFOX_NAME_LENGTH = 45;
 export const MAX_SUMMARY_LENGTH = 132;
 export const TARGET_SUMMARY_LENGTH = 130;
 

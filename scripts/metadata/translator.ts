@@ -4,33 +4,20 @@ import {
   LOCALE_NAMES,
   MAX_SUMMARY_LENGTH,
   REFERENCE_LOCALE,
-  SRC_LOCALES_DIR,
   STORE_METADATA_DIR,
   TARGET_SUMMARY_LENGTH,
 } from './config';
+import { readLocaleStrings } from './localeParser';
 import type { MetadataContent, TranslationOptions } from './types';
 import { countBulletPoints } from './validator';
 
 export function extractGlossary(locale: string): Record<string, string> {
-  const ymlPath = path.join(SRC_LOCALES_DIR, `${locale}.yml`);
-  if (!fs.existsSync(ymlPath)) {
-    return {};
-  }
-
-  const content = fs.readFileSync(ymlPath, 'utf-8');
+  const strings = readLocaleStrings(locale);
   const glossary: Record<string, string> = {};
 
-  const lines = content.split('\n');
-  for (const line of lines) {
-    const trimmed = line.trim();
-    if (!trimmed || trimmed.startsWith('#')) continue;
-
-    const match = trimmed.match(/^([a-zA-Z0-9_-]+):\s*['"]?(.*?)['"]?$/);
-    if (match) {
-      const [, key, val] = match;
-      if (key && val && !val.includes('$1') && !val.startsWith('{')) {
-        glossary[key] = val.replace(/^['"]|['"]$/g, '');
-      }
+  for (const [key, val] of Object.entries(strings)) {
+    if (val && !val.includes('$1') && !val.startsWith('{')) {
+      glossary[key] = val;
     }
   }
 

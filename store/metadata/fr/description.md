@@ -1,18 +1,19 @@
-Marre de la visionneuse de code source fade et sans style de votre navigateur ? Source Code & Font Viewer est là pour y remédier. Affichez (et mettez en forme) le code source de n'importe quelle page web avec une mise en forme impeccable et une superbe coloration syntaxique, directement depuis le menu contextuel ou d'un seul clic sur l'icône de la barre d'outils. Fini les blocs de texte illisibles. Juste du code propre et coloré, comme il se doit.
+Marre de la visionneuse de code source fade et sans style de votre navigateur ? Source Code & Font Viewer la remplace par du code propre, coloré et parfaitement mis en forme. Affichez et embellissez le code source de n'importe quelle page web depuis le menu contextuel, l'icône de la barre d'outils ou le raccourci clavier Alt+U — fini les blocs de texte illisibles.
 
 ✨ Ce que vous obtenez :
-• Superbe coloration syntaxique pour HTML, CSS, JavaScript, JSON et XML
-• Formatez et embellissez automatiquement les fichiers CSS, JS, JSON et HTML minifiés
-• Formatez directement le code source d'un fichier CSS/JS/JSON/XML brut lorsque vous l'ouvrez
-• Une barre latérale et une arborescence interactives : parcourez tous les scripts externes, feuilles de style, polices, images et ressources liées dans une arborescence virtuelle organisée, avec des raccourcis rapides pour inspecter chaque élément
-• Bouton de copie rapide : copiez le code formaté en un clic, ou utilisez le menu déroulant pour copier le code source brut ou l'URL avec confirmation instantanée
-• Recherche textuelle intégrale (Cmd/Ctrl+F) dans tout le code source (et pas seulement la partie visible) avec suivant/précédent, respect de la casse, mot entier, expressions régulières et modes de recherche structurelle avancés (XPath, sélecteurs CSS, JSONPath)
-• Téléchargement en un clic du code source formaté avec nom de fichier intelligent : l'HTML téléchargé s'affiche toujours localement et les feuilles de style retrouvent leurs polices et images
-• Visionneuse de polices intégrée : prévisualisez n'importe quelle police web (woff2, woff, ttf, otf) avec votre propre texte d'exemple, taille, graisse et style, ainsi qu'une grille de glyphes des caractères couverts (cliquez sur un glyphe pour le copier)
-• Un large choix de thèmes clairs et sombres
-• Retour à la ligne automatique, numéros de ligne et réducteur de code
-• Liens cliquables pour naviguer entre les ressources sans quitter la visionneuse
-• Basculement en un clic vers l'affichage du code source natif du navigateur
-• Disponible en plusieurs langues
+• Coloration syntaxique pour HTML, CSS, JavaScript, JSON et XML propulsée par CodeMirror 6
+• Formatage et embellissement automatiques : rendez lisibles les fichiers HTML, CSS, JS, JSON et XML minifiés
+• Formatage automatique sur place (in-place) lors de l'ouverture directe d'une URL CSS, JS, JSON ou XML brute, tout en conservant l'URL d'origine dans la barre d'adresse
+• Barre latérale de références et arborescence virtuelle interactives : parcourez scripts externes, feuilles de style, polices, images et ressources liées avec raccourcis d'inspection rapide
+• Recherche plein texte et structurelle (Cmd/Ctrl+F) dans tout le code source : respect de la casse, mot entier, expressions régulières, ainsi que XPath, sélecteurs CSS (HTML/XML) et JSONPath (JSON) avec exemples intégrés
+• Visionneuse de polices web intégrée : prévisualisez les polices woff2, woff, ttf, otf et eot avec texte d'exemple personnalisé, taille, graisse, style, sélecteur de système d'écriture et grille de glyphes cliquable (cliquez sur un glyphe pour le copier)
+• Fichiers et dossiers locaux : glissez-déposez des fichiers et dossiers HTML, CSS, JS, JSON ou XML directement dans la visionneuse, ou inspectez les URL file:///
+• Bouton de copie rapide à menu déroulant : copiez le code formaté en un clic, ou utilisez le menu pour copier le code brut ou l'URL avec confirmation instantanée
+• Téléchargement en un clic avec nom de fichier intelligent : l'HTML téléchargé continue de s'afficher localement et les feuilles de style conservent le lien vers leurs polices et images
+• 45 thèmes clairs et sombres (Dracula, Monokai, Nord, Tokyo Night, GitHub, VS Code, Solarized et plus encore) avec taille de police ajustable
+• Retour à la ligne automatique, numéros de ligne, pliage de code et liens cliquables pour naviguer entre les ressources sans quitter la visionneuse
+• Raccourci clavier (Alt+U) et basculement en un clic vers la visionneuse native du navigateur
+• 100 % gratuit, open source (GPL-3.0) et respectueux de la vie privée : zéro publicité, zéro télémétrie, zéro pistage — tout s'exécute localement dans votre navigateur
+• Disponible en 9 langues (anglais, français, allemand, espagnol, italien, japonais, portugais, chinois simplifié)
 
-Idéal pour les développeurs, les web designers et tous ceux qui ont besoin d'afficher ou de mettre en forme du code source HTML, CSS, JavaScript, JSON ou XML, ou d'inspecter une police web. Une visionneuse de code source, de JSON/XML, de polices et un outil de mise en forme tout-en-un clair et épuré.
+Idéal pour les développeurs web, ingénieurs front-end, testeurs QA et designers qui recherchent une visionneuse et un formateur HTML/CSS/JS/JSON/XML clair, un inspecteur XPath/CSS/JSONPath ou une visionneuse de polices web dans une seule extension légère et respectueuse de la vie privée.
