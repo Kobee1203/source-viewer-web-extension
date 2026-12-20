@@ -264,8 +264,8 @@ importers:
         specifier: 4.25.12
         version: 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
       '@uiw/codemirror-theme-nord':
-        specifier: 4.25.12
-        version: 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
+        specifier: 4.25.14
+        version: 4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
       '@uiw/codemirror-theme-okaidia':
         specifier: 4.25.14
         version: 4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
@@ -1241,8 +1241,8 @@ packages:
   '@uiw/codemirror-theme-noctis-lilac@4.25.12':
     resolution: {integrity: sha512-qZ2V7tBTQuNbyJKx7RT0qCeP1ml1Ea9pgH0kqtmO27HK+HHpZVNHGGgMwSDQyPEqeZWuVns6tw/40Ws7tpH28g==}
 
-  '@uiw/codemirror-theme-nord@4.25.12':
-    resolution: {integrity: sha512-UNL23kxoGrEgBu0DBSDNGOyQI97bsBUqWU3SqdGVBHBvsSG00QJLNrVT6IjsGj2HHf+slgIz57I03AEDi9XDJA==}
+  '@uiw/codemirror-theme-nord@4.25.14':
+    resolution: {integrity: sha512-dgYDfKHefhjwhmqyxd+Shici2OTM9VZmTNdphXY7vLMf8nO60rgnctPWXi0W7mmnBAFw2PIJG7OQaqTZSSk7Sg==}
 
   '@uiw/codemirror-theme-okaidia@4.25.14':
     resolution: {integrity: sha512-dfr3Uc+324bubvQVFPQo4WNOShCF8uI+hfgPFiWZqnyOvyUIZq5AeAIQncXqddIzGSqCZPH5r/+402CDkU5nsw==}
@@ -4580,11 +4580,11 @@ snapshots:
       - '@codemirror/state'
       - '@codemirror/view'
 
-  '@uiw/codemirror-theme-nord@4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)':
+  '@uiw/codemirror-theme-nord@4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)':
     dependencies:
       '@babel/runtime': 7.29.10
       '@lezer/highlight': 1.2.5
-      '@uiw/codemirror-themes': 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
+      '@uiw/codemirror-themes': 4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
     transitivePeerDependencies:
       - '@codemirror/language'
       - '@codemirror/state'
