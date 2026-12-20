@@ -1,7 +1,7 @@
 Marre de la visionneuse de code source fade et sans style de votre navigateur ? Source Code & Font Viewer la remplace par du code propre, coloré et parfaitement mis en forme. Affichez et embellissez le code source de n'importe quelle page web depuis le menu contextuel, l'icône de la barre d'outils ou le raccourci clavier Alt+U — fini les blocs de texte illisibles.
 
 ✨ Ce que vous obtenez :
-• Coloration syntaxique pour HTML, CSS, JavaScript, JSON et XML propulsée par CodeMirror 6
+• Coloration syntaxique pour HTML, CSS, JavaScript, JSON et XML
 • Formatage et embellissement automatiques : rendez lisibles les fichiers HTML, CSS, JS, JSON et XML minifiés
 • Formatage automatique sur place (in-place) lors de l'ouverture directe d'une URL CSS, JS, JSON ou XML brute, tout en conservant l'URL d'origine dans la barre d'adresse
 • Barre latérale de références et arborescence virtuelle interactives : parcourez scripts externes, feuilles de style, polices, images et ressources liées avec raccourcis d'inspection rapide
@@ -10,7 +10,7 @@ Marre de la visionneuse de code source fade et sans style de votre navigateur ? 
 • Fichiers et dossiers locaux : glissez-déposez des fichiers et dossiers HTML, CSS, JS, JSON ou XML directement dans la visionneuse, ou inspectez les URL file:///
 • Bouton de copie rapide à menu déroulant : copiez le code formaté en un clic, ou utilisez le menu pour copier le code brut ou l'URL avec confirmation instantanée
 • Téléchargement en un clic avec nom de fichier intelligent : l'HTML téléchargé continue de s'afficher localement et les feuilles de style conservent le lien vers leurs polices et images
-• 45 thèmes clairs et sombres (Dracula, Monokai, Nord, Tokyo Night, GitHub, VS Code, Solarized et plus encore) avec taille de police ajustable
+• 45 thèmes clairs et sombres avec taille de police ajustable
 • Retour à la ligne automatique, numéros de ligne, pliage de code et liens cliquables pour naviguer entre les ressources sans quitter la visionneuse
 • Raccourci clavier (Alt+U) et basculement en un clic vers la visionneuse native du navigateur
 • 100 % gratuit, open source (GPL-3.0) et respectueux de la vie privée : zéro publicité, zéro télémétrie, zéro pistage — tout s'exécute localement dans votre navigateur
