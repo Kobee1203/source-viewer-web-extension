@@ -252,8 +252,8 @@ importers:
         specifier: 4.25.12
         version: 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
       '@uiw/codemirror-theme-material':
-        specifier: 4.25.12
-        version: 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
+        specifier: 4.25.14
+        version: 4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
       '@uiw/codemirror-theme-monokai':
         specifier: 4.25.12
         version: 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
@@ -1229,8 +1229,8 @@ packages:
   '@uiw/codemirror-theme-kimbie@4.25.12':
     resolution: {integrity: sha512-fPgazu8eqoevUl6cuC2LZsO/7g+6ENySH9I7BjW6mBrqC1gRMW0+lhedMMGMwGoLjEBIipRYgCiiNx6a0Lbv+A==}
 
-  '@uiw/codemirror-theme-material@4.25.12':
-    resolution: {integrity: sha512-Meh4ImDVV2QzOs4QsIuMK1G/O7dPUL2HzyYU4FfVoo0danFhEPj2kJhvxLu7qabFwqfuQHija208gP302RuLYg==}
+  '@uiw/codemirror-theme-material@4.25.14':
+    resolution: {integrity: sha512-rENGJQgRjZh1jHfRSgka/PQSoiNmuq68qUW4GTieQXyeVNhaVBQLi6GwgWohS5Jvk3ggk4Kek3fRchhQO9b4Jw==}
 
   '@uiw/codemirror-theme-monokai-dimmed@4.25.14':
     resolution: {integrity: sha512-OPpu7foiI/byF4+M6URHmgVtHbjLVtiCyPOFcGffkzK7l7W/lsE7UlKEcCbcTP4UiSN6q256Kph2YiHtCNlhAw==}
@@ -4540,11 +4540,11 @@ snapshots:
       - '@codemirror/state'
       - '@codemirror/view'
 
-  '@uiw/codemirror-theme-material@4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)':
+  '@uiw/codemirror-theme-material@4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)':
     dependencies:
       '@babel/runtime': 7.29.10
       '@lezer/highlight': 1.2.5
-      '@uiw/codemirror-themes': 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
+      '@uiw/codemirror-themes': 4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
     transitivePeerDependencies:
       - '@codemirror/language'
       - '@codemirror/state'
