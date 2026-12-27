@@ -198,8 +198,8 @@ importers:
         specifier: ^1.72.0
         version: 1.72.0(vue@3.5.44(typescript@6.0.3))
       '@uiw/codemirror-theme-abcdef':
-        specifier: 4.25.13
-        version: 4.25.13(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
+        specifier: 4.25.15
+        version: 4.25.15(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
       '@uiw/codemirror-theme-abyss':
         specifier: 4.25.14
         version: 4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
@@ -1175,8 +1175,8 @@ packages:
     resolution: {integrity: sha512-XSZmOtMUbWCBIM+2BK134FyMFxmll1mW2mPLk/PSwYQYzGIPMgJAqL929U4qXVizLv7Xq5b7r41/o7Ombuwk0g==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@uiw/codemirror-theme-abcdef@4.25.13':
-    resolution: {integrity: sha512-Ab602Znl/rC1qpmxiSCqLYR6KMG+JQXGjhr+W6tSdwW92af14g58ct9QpnVOlzBNo6Guk7nGp97V4FTun6jyTQ==}
+  '@uiw/codemirror-theme-abcdef@4.25.15':
+    resolution: {integrity: sha512-1/OwW65ydfRhy6G7v8wosXpWXl3BhMWdLOJoOfP7wnJaaY6StTV3douYFwuH7aemMhez5UZt+rWxs9XCNPiCTQ==}
 
   '@uiw/codemirror-theme-abyss@4.25.14':
     resolution: {integrity: sha512-64DahtowDNxunGTTCAJWMQnENqhgNInw2MMdlZwPragCTlfG7yKP9yP57pHfrvVZ7oG2MH4+U5FHZ2sid9hQ4w==}
@@ -1287,15 +1287,15 @@ packages:
       '@codemirror/state': '>=6.0.0'
       '@codemirror/view': '>=6.0.0'
 
-  '@uiw/codemirror-themes@4.25.13':
-    resolution: {integrity: sha512-2sai+4dRRrbutz4jHyHaJDYf7beTdRYN3p1ciiE/spEH03grc58f8n2yNnUQRz3zjFRALDjMnzEu8A5LukMKyQ==}
+  '@uiw/codemirror-themes@4.25.14':
+    resolution: {integrity: sha512-tYTmyPq0c9CtBIYpRBTOu6BV6r+A2JjkHjBtGXKGEiQ8wJ0P+QmzKH+LnaTnnY6ZZI74B3C2VqYB3Ou78tnrMw==}
     peerDependencies:
       '@codemirror/language': '>=6.0.0'
       '@codemirror/state': '>=6.0.0'
       '@codemirror/view': '>=6.0.0'
 
-  '@uiw/codemirror-themes@4.25.14':
-    resolution: {integrity: sha512-tYTmyPq0c9CtBIYpRBTOu6BV6r+A2JjkHjBtGXKGEiQ8wJ0P+QmzKH+LnaTnnY6ZZI74B3C2VqYB3Ou78tnrMw==}
+  '@uiw/codemirror-themes@4.25.15':
+    resolution: {integrity: sha512-Ea75vuSXznq5GcU3E1IwqL55upzFgBuLgdh21v7N1OqO2YX6CsVIAolOkddDG3+rQ0O4GkbcsG3VylGiGTqaiQ==}
     peerDependencies:
       '@codemirror/language': '>=6.0.0'
       '@codemirror/state': '>=6.0.0'
@@ -4374,11 +4374,11 @@ snapshots:
       '@typescript-eslint/types': 8.74.0
       eslint-visitor-keys: 5.0.1
 
-  '@uiw/codemirror-theme-abcdef@4.25.13(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)':
+  '@uiw/codemirror-theme-abcdef@4.25.15(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)':
     dependencies:
       '@babel/runtime': 7.29.10
       '@lezer/highlight': 1.2.5
-      '@uiw/codemirror-themes': 4.25.13(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
+      '@uiw/codemirror-themes': 4.25.15(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
     transitivePeerDependencies:
       - '@codemirror/language'
       - '@codemirror/state'
@@ -4729,13 +4729,13 @@ snapshots:
       '@codemirror/state': 6.7.6
       '@codemirror/view': 6.44.2
 
-  '@uiw/codemirror-themes@4.25.13(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)':
+  '@uiw/codemirror-themes@4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)':
     dependencies:
       '@codemirror/language': 6.13.1
       '@codemirror/state': 6.7.6
       '@codemirror/view': 6.44.2
 
-  '@uiw/codemirror-themes@4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)':
+  '@uiw/codemirror-themes@4.25.15(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)':
     dependencies:
       '@codemirror/language': 6.13.1
       '@codemirror/state': 6.7.6
