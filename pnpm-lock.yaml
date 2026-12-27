@@ -285,8 +285,8 @@ importers:
         specifier: 4.25.12
         version: 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
       '@uiw/codemirror-theme-tokyo-night-day':
-        specifier: 4.25.14
-        version: 4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
+        specifier: 4.25.15
+        version: 4.25.15(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
       '@uiw/codemirror-theme-tokyo-night-storm':
         specifier: 4.25.12
         version: 4.25.12(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
@@ -1259,8 +1259,8 @@ packages:
   '@uiw/codemirror-theme-sublime@4.25.12':
     resolution: {integrity: sha512-Ow9mY7/3t0egjEylg8fAAlXpYWih51IDXXsQ5eFxgN4GIRvT9B8YdAL8VvMrTK6U77PPupIyiEJwFGw3EPm6lQ==}
 
-  '@uiw/codemirror-theme-tokyo-night-day@4.25.14':
-    resolution: {integrity: sha512-Fnp8bI2xSbOTJBq0HDOOCY5Y6IaI/gzXEw/LNTjLZlmTtk8vMorVXJ8py1rpu3zmEKd7+Lfd5rwYrMStNLtxZg==}
+  '@uiw/codemirror-theme-tokyo-night-day@4.25.15':
+    resolution: {integrity: sha512-n8GT+SzU69DWBigoV5d5mxprnAkYnWk6xEBJttB2n1BbkBlTVOw2mHDkKVu1xiMfBiUcvlbeSliyCTnVbjqfYQ==}
 
   '@uiw/codemirror-theme-tokyo-night-storm@4.25.12':
     resolution: {integrity: sha512-NDIjgr4T44R2bJJwZajjqzxuwO9M7RBg9mOszMWlvmMcraiP+rRpb7jM9HG+Xc8OUi1cUOVOUWTKCD+3V38KMA==}
@@ -1296,6 +1296,13 @@ packages:
 
   '@uiw/codemirror-themes@4.25.14':
     resolution: {integrity: sha512-tYTmyPq0c9CtBIYpRBTOu6BV6r+A2JjkHjBtGXKGEiQ8wJ0P+QmzKH+LnaTnnY6ZZI74B3C2VqYB3Ou78tnrMw==}
+    peerDependencies:
+      '@codemirror/language': '>=6.0.0'
+      '@codemirror/state': '>=6.0.0'
+      '@codemirror/view': '>=6.0.0'
+
+  '@uiw/codemirror-themes@4.25.15':
+    resolution: {integrity: sha512-Ea75vuSXznq5GcU3E1IwqL55upzFgBuLgdh21v7N1OqO2YX6CsVIAolOkddDG3+rQ0O4GkbcsG3VylGiGTqaiQ==}
     peerDependencies:
       '@codemirror/language': '>=6.0.0'
       '@codemirror/state': '>=6.0.0'
@@ -4646,11 +4653,11 @@ snapshots:
       - '@codemirror/state'
       - '@codemirror/view'
 
-  '@uiw/codemirror-theme-tokyo-night-day@4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)':
+  '@uiw/codemirror-theme-tokyo-night-day@4.25.15(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)':
     dependencies:
       '@babel/runtime': 7.29.10
       '@lezer/highlight': 1.2.5
-      '@uiw/codemirror-themes': 4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
+      '@uiw/codemirror-themes': 4.25.15(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)
     transitivePeerDependencies:
       - '@codemirror/language'
       - '@codemirror/state'
@@ -4729,6 +4736,12 @@ snapshots:
       '@codemirror/view': 6.44.2
 
   '@uiw/codemirror-themes@4.25.14(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)':
+    dependencies:
+      '@codemirror/language': 6.13.1
+      '@codemirror/state': 6.7.6
+      '@codemirror/view': 6.44.2
+
+  '@uiw/codemirror-themes@4.25.15(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)':
     dependencies:
       '@codemirror/language': 6.13.1
       '@codemirror/state': 6.7.6
