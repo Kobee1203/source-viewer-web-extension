@@ -15,3 +15,7 @@ updates:
         patterns:
           - 'playwright'
           - '@playwright/*'
+      # @uiw/codemirror-theme-* packages share @uiw/codemirror-themes: one pull request avoids lockfile conflicts.
+      codemirror-themes:
+        patterns:
+          - '@uiw/codemirror-theme-*'
